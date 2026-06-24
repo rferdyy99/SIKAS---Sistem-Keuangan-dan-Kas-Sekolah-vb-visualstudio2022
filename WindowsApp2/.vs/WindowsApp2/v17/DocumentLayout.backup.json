@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|c:\\users\\ferdy\\downloads\\peng\\pemvis anjay\\pokoke anyar\\windowsapp2\\form 1\\formmaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formmaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formmaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formmaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formdatasiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formdatasiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formeditpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formeditpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formprofile.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formprofile.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formlaporan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formtambahpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formtambahpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formtambahpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formtambahpengeluaran.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formedit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formedit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formedit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formedit.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formeditpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formeditpemasukan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\formdatasiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\formdatasiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BC114C93-54A0-497D-9815-DCC8DECEFB77}|form 1\\form 1.vbproj|solutionrelative:form 1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormLOGIN.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLOGIN.vb",
+              "RelativeDocumentMoniker": "form 1\\FormLOGIN.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLOGIN.vb",
+              "RelativeToolTip": "form 1\\FormLOGIN.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-17T05:05:47.025Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormDataSiswa.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormDataSiswa.vb",
+              "RelativeDocumentMoniker": "form 1\\FormDataSiswa.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormDataSiswa.vb [Design]",
+              "RelativeToolTip": "form 1\\FormDataSiswa.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-17T06:41:29.798Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormLaporan.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLaporan.vb",
+              "RelativeDocumentMoniker": "form 1\\FormLaporan.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLaporan.vb [Design]",
+              "RelativeToolTip": "form 1\\FormLaporan.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-23T08:50:02.469Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormMaster.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormMaster.vb",
+              "RelativeDocumentMoniker": "form 1\\FormMaster.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormMaster.vb [Design]*",
+              "RelativeToolTip": "form 1\\FormMaster.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T16:49:59.774Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMaster.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormMaster.vb",
+              "RelativeDocumentMoniker": "form 1\\FormMaster.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormMaster.vb*",
+              "RelativeToolTip": "form 1\\FormMaster.vb*",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAUwPAAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T16:50:17.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormPemasukan.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPemasukan.vb",
+              "RelativeDocumentMoniker": "form 1\\FormPemasukan.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPemasukan.vb [Design]",
+              "RelativeToolTip": "form 1\\FormPemasukan.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-23T11:54:32.865Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormPemasukan.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPemasukan.vb",
+              "RelativeDocumentMoniker": "form 1\\FormPemasukan.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPemasukan.vb",
+              "RelativeToolTip": "form 1\\FormPemasukan.vb",
+              "ViewState": "AgIAAA0BAAAAAAAAAADwvxkBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-29T07:22:48.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormPengeluaran.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPengeluaran.vb",
+              "RelativeDocumentMoniker": "form 1\\FormPengeluaran.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPengeluaran.vb [Design]",
+              "RelativeToolTip": "form 1\\FormPengeluaran.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-21T18:53:24.345Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormPengeluaran.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPengeluaran.vb",
+              "RelativeDocumentMoniker": "form 1\\FormPengeluaran.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormPengeluaran.vb",
+              "RelativeToolTip": "form 1\\FormPengeluaran.vb",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAswGQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-29T07:39:23.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Formeditpemasukan.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formeditpemasukan.vb",
+              "RelativeDocumentMoniker": "form 1\\Formeditpemasukan.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formeditpemasukan.vb [Design]",
+              "RelativeToolTip": "form 1\\Formeditpemasukan.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-11T07:28:43.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormLOGIN.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLOGIN.vb",
+              "RelativeDocumentMoniker": "form 1\\FormLOGIN.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLOGIN.vb [Design]",
+              "RelativeToolTip": "form 1\\FormLOGIN.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-17T02:50:23.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormLaporan.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLaporan.vb",
+              "RelativeDocumentMoniker": "form 1\\FormLaporan.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormLaporan.vb",
+              "RelativeToolTip": "form 1\\FormLaporan.vb",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAswLsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-14T08:10:48.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Form2.vb",
+              "RelativeDocumentMoniker": "form 1\\Form2.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Form2.vb [Design]",
+              "RelativeToolTip": "form 1\\Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-11T04:03:40.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormProfile.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormProfile.vb",
+              "RelativeDocumentMoniker": "form 1\\FormProfile.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormProfile.vb [Design]",
+              "RelativeToolTip": "form 1\\FormProfile.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T05:22:20.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Form2.vb",
+              "RelativeDocumentMoniker": "form 1\\Form2.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Form2.vb",
+              "RelativeToolTip": "form 1\\Form2.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-11T04:54:33.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Formtambahpengeluaran.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formtambahpengeluaran.vb",
+              "RelativeDocumentMoniker": "form 1\\Formtambahpengeluaran.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formtambahpengeluaran.vb",
+              "RelativeToolTip": "form 1\\Formtambahpengeluaran.vb",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwCoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-10T05:37:51.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Formeditpemasukan.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formeditpemasukan.vb",
+              "RelativeDocumentMoniker": "form 1\\Formeditpemasukan.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formeditpemasukan.vb",
+              "RelativeToolTip": "form 1\\Formeditpemasukan.vb",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-11T07:53:52.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormEdit.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormEdit.vb",
+              "RelativeDocumentMoniker": "form 1\\FormEdit.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormEdit.vb",
+              "RelativeToolTip": "form 1\\FormEdit.vb",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T05:54:20.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormEdit.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormEdit.vb",
+              "RelativeDocumentMoniker": "form 1\\FormEdit.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormEdit.vb [Design]",
+              "RelativeToolTip": "form 1\\FormEdit.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T05:51:08.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Formtambahpengeluaran.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formtambahpengeluaran.vb",
+              "RelativeDocumentMoniker": "form 1\\Formtambahpengeluaran.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\Formtambahpengeluaran.vb [Design]",
+              "RelativeToolTip": "form 1\\Formtambahpengeluaran.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T05:48:18.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormDataSiswa.vb",
+              "DocumentMoniker": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormDataSiswa.vb",
+              "RelativeDocumentMoniker": "form 1\\FormDataSiswa.vb",
+              "ToolTip": "C:\\Users\\ferdy\\Downloads\\peng\\pemvis anjay\\pokoke anyar\\WindowsApp2\\form 1\\FormDataSiswa.vb",
+              "RelativeToolTip": "form 1\\FormDataSiswa.vb",
+              "ViewState": "AgIAALUAAAAAAAAAAAAwwNkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T05:10:57.869Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
